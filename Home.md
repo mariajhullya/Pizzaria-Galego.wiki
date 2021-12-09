@@ -4,9 +4,9 @@ O Projeto é running example da disciplina de Análise e Projeto de Sistemas.
 | Nome | Função |
 | ----- | ------------------- |
 | Maria Jhullya | Líder |
-| Maria Eduarda Nunes | 
-| Ranna | 
-| Jardel |
+| Maria Eduarda Nunes | Desenvolvedor |
+| Ranna | Desenvolvedor |
+| Jardel | Desenvolvedor |
 
 
 
