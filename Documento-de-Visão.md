@@ -13,7 +13,7 @@ Qual a oportunidade
 # Instrução do problema 
 |o problema seria| conteúdo  |
 | ----- | ------------------- |
-|que afeta|Célula de conteúdo|
+|sem controle das vendas feitas em cada pizzaria de forma detalhada | o software precisa oferecer  uma lista com os funcionários de todas as pizzarias de forma categorizada e com seus dados pessoais e salários listados. Assim como os gastos com ingredientes que precisam ser comunicados através de uma lista com seus nomes e preços. As listas ficaram armazenadas de forma que possam ser sempre acessadas pelos gerentes. |
 |**cujo impacto é **|Célula de conteúdo  |
 |e uma boa solução seria  | Célula de conteúdo |
 # Instrução de posição do produto 
