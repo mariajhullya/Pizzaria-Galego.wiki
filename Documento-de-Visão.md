@@ -8,13 +8,13 @@ Este projeto tem meios como suprir a necessidade de controle e 1. gerenciamento 
 
 # Posição 
 # Oportunidade 
-Qual a oportunidade
+Oportunidade de melhorar o fluxo de caixa das pizzarias administradas pelo galego 
 
 # Instrução do problema 
 |o problema seria| sem controle das vendas feitas em cada pizzaria de forma detalhada  |
 | ----- | ------------------- |
-|que afeta |as finançias do galego e o tempo |
-|**cujo impacto é **|prejuízo  financeiro   |
+|que afeta |as finançias das pizzarias do galego |
+|**cujo impacto é **|um grande prejuízo  financeiro que pode acarretar em atrasos de salários e falta de estoque de comida    |
 |e uma boa solução seria  |o software precisa oferecer  uma lista com os funcionários de todas as pizzarias de forma categorizada e com seus dados pessoais e salários listados. Assim como os gastos com ingredientes que precisam ser comunicados através de uma lista com seus nomes e preços. As listas ficaram armazenadas de forma que possam ser sempre acessadas pelos gerentes.|
 # Instrução de posição do produto 
 # Visão geral do produto 
