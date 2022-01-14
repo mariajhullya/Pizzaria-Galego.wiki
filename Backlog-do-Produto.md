@@ -21,3 +21,4 @@
 | US01 | Eu como proprietário gostaria de responder às avaliações dos clientes |
 | US01 | Eu como proprietário desejo impor valor mínimo para pedidos |
 | US02 | Como cliente gostaria da opção de apagar conta |
+| US02 | Como cliente gostaria de receber notificações em caso de códigos promocionais |
