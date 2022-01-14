@@ -8,8 +8,7 @@ Este projeto tem meios como suprir a necessidade de controle e 1. gerenciamento 
 
 # Posição 
 ## Oportunidade 
-De melhorar a visão admistrativa das pizzarias do galego podendo futuramente aumentar sua franquia de pizzarias e gerar mas lucro que seus concorrentes 
-
+Com o momento de Pandemia e dado o isolamento houve uma crescente demanda por serviços de delivery. Dessa forma a solução pretende melhorar a visão admistrativa das pizzarias do galego podendo futuramente aumentar sua franquia de pizzarias e gerar mas lucro que seus concorrentes.
 
 
 
