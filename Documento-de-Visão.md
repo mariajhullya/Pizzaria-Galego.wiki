@@ -29,12 +29,13 @@ de  produtos adquiridos e  vendidos em cada pizzaria
 # Avaliar pedidos
 Permite ao cliente  avaliar os pedidos realizados 
 # Visualizar informações  do produto 
-Esse recurso vai permitir que o cliente veja as informações do pedido feitoo como tempo estimado da entrega,nome do entregador e notificação de entrega 
+Esse recurso vai permitir que o cliente veja as informações do pedido feito como o tempo estimado da entrega,nome do entregador alem da notificação de entrega realizada apos a confirmação  de compra
 # Dados das pizzarias
 O sistema vai manter informações  de cadastro  dos produtos,pizzaria,funcionários,clientes e pedidos
 # Cardapio 
-O clinte podera ver as opções de produtos  disponíveis e indisponiveis em cada pizzaria do galego 
-Podendo escolher  mais de um produto pra compra 
+O clinte podera ver as opções de produtos  disponíveis e indisponiveis de cada pizzaria do galego 
+podendo escolher  mais de um produto pra compra
+ 
 
 
    
