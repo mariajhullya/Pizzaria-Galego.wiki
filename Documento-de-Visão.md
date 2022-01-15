@@ -37,7 +37,7 @@ O clinte podera ver as opções de produtos  disponíveis e indisponiveis de cad
 podendo escolher  mais de um produto pra compra
 
 # Rembolso
-Se o cliente  tiver motivos para reclamar  do produto,da pizzaria ou do app poderá pedir Rembolso 
+Se o cliente  tiver motivos para reclamar  do produtos da pizzaria ou do app poderá pedir Rembolso através desse recurso 
  
 
 
