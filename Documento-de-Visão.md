@@ -20,11 +20,10 @@ Com o momento de Pandemia e dado o isolamento houve uma crescente demanda por se
 |e uma boa solução seria  | um aplicativo para fazer controle de pedidos dos clientes. Aplicação web para fazer controle interno da pizzaria.  |
 # Visão geral do produto 
 ##  Perspectiva do Produto 
-O sistema irá oferecer uma maneira informatizada e eficiente de controlar o caixa das pizzarias 
+O sistema irá oferecer uma maneira informatizada e eficiente de controlar os pedidos e o fluxo caixa das pizzarias do galego
 
 # Recursos do produto 
-|Funções |conteudo|
-| ----- | ------------------- |
-|Função 1|Listagem dos funcionários |
- |Função 2 |Listagem dos dados dos funcionários |
- |Função 3 |armazenamento dos dados|
+# Visualizar informações  de cada pizzaria
+Esse recurso vai permitir ao proprietário  ver informações como  gastos,lucros alem 
+de  produtos adquiridos e  vendidos em cada pizzaria 
+# Visualizar informações  do produto 
