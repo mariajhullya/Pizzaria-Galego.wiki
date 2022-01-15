@@ -43,6 +43,8 @@ Com esse sistema o gerente  podera disponibilizar cupons de desconto  aos client
 # Notificações 
 Com esse recurso  o cliente sera noticado quando tiver promoção 
 e descontos de produtos alem de ser notificado quando  sua compra sair para entrega e quando seu pedido chegar
+# Cancelamento de pedido
+Com esse recurso o cliente caso desista da compra do pedido podera cancelar  o pedido antes da compra ser realiza não sera possível cancelar o pedido apos a compra  ser realizada 
 
 
 
