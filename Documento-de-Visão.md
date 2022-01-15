@@ -27,9 +27,9 @@ O sistema irá oferecer uma maneira informatizada e eficiente de controlar os pe
 Esse recurso vai permitir ao proprietário  ver informações como  gastos,lucros alem 
 de  produtos adquiridos e  vendidos de cada pizzaria 
 # Avaliar pedidos
-Permite ao cliente  avaliar o atendimento da pizzaria podendo  dar no máximo 5 extrelas e no mínimo 1 extrela 
+Permite ao cliente  avaliar o atendimento da pizzaria podendo  dar no máximo 5 extrelas e no mínimo 1 extrela ao atendimento dos funcionários dando o feedback nessesario 
 # Visualizar informações  do produto 
-Esse recurso vai permitir que o cliente veja as informações do pedido feito como o tempo estimado da entrega,nome do entregador alem da notificação de entrega realizada apos a confirmação  de compra
+Esse recurso vai permitir que o cliente veja as informações dos pedido feito como o tempo estimado da entrega,nome do entregador alem da notificação de entrega realizada apos a confirmação  de compra
 # Dados das pizzarias
 O sistema vai manter informações  de cadastro  dos clientes  e dos funcionários como cpf, conta de usuário,nome,idade e salario de forma segura 
 # Cardapio 
@@ -38,6 +38,8 @@ podendo escolher  mais de um produto pra compra
 
 # Rembolso
 Se o cliente  tiver motivos para reclamar  da pizzaria poderá pedir Rembolso através desse recurso
+# Dados do gerente 
+
 
 
  
