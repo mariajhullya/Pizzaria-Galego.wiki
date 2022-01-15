@@ -26,4 +26,11 @@ O sistema irá oferecer uma maneira informatizada e eficiente de controlar os pe
 # Visualizar informações  de cada pizzaria
 Esse recurso vai permitir ao proprietário  ver informações como  gastos,lucros alem 
 de  produtos adquiridos e  vendidos em cada pizzaria 
+# Avaliar pedidos
+Permite ao cliente  avaliar os pedidos realizados 
 # Visualizar informações  do produto 
+Esse recurso vai permitir que o cliente veja as informações do pedido feitoo como tempo estimado da entrega,nome do entregador e notificação de entrega 
+# Dados das pizzarias
+O sistema vai manter informações  de cadastro  dos produtos,pizzaria,funcionários,clientes e pedidos
+
+   
