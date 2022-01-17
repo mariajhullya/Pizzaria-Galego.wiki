@@ -27,7 +27,7 @@ O sistema irá oferecer uma maneira informatizada e eficiente de controlar os pe
 Esse recurso vai permitir ao proprietário  ver informações como gastos, lucro além 
 de produtos adquiridos e vendidos de cada pizzaria.
 ###  Avaliar pedidos
-Permite ao cliente  avaliar o atendimento da pizzaria podendo dar no máximo 5 estrelas e no mínimo 1 estrela ao atendimento dos funcionários dando o feedback necessário.
+Permite ao cliente  avaliar o atendimento da pizzaria podendo dar no máximo 5 estrelas e no mínimo 1 estrela ao atendimento dos funcionários dando o feedback necessário aos funcionários 
 ### Visualizar informações  do produto 
 Esse recurso vai permitir que o cliente veja as informações dos pedidos feitos, como o tempo estimado de entrega e nome do entregador. 
 ###  Dados das pizzarias
