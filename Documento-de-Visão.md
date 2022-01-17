@@ -37,7 +37,8 @@ O cliente poderá ver as opções de produtos  disponíveis de cada pizzaria do 
 podendo escolher mais de um produto para compra.
 ###  Reembolso
 Se o cliente tiver motivos para reclamar da pizzaria poderá pedir reembolso através desse recurso.
-### Dados do gerente 
+### Dados do gerente
+
 Com esse sistema o gerente poderá disponibilizar cupons de desconto  aos clientes, poderá modificar o preço dos produtos e terá os dados dos funcionários como salário, nome do empregado e tempo de emprego.
 ###  Notificações 
 Com esse recurso  o cliente será notificado quando tiver promoção e descontos de produtos além de ser notificado quando  sua compra sair para entrega e quando seu pedido chegar.
