@@ -4,7 +4,7 @@
 Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução para Pizzaria do Galego.
 
 ##  Escopo 
-Este projeto tem meios como suprir a necessidade de controle e 1. gerenciamento da Pizzaria do Galego.
+Este projeto tem meios como suprir a necessidade de controle da pizzaria do Galego por meio de um aplicativo de delivery. Onde a solução dispõe acompanhamento de entrega em tempo real, segurança e privacidade de dados, acesso técnico à funcionários e proprietário.
 
 # Posição 
 ## Oportunidade 
