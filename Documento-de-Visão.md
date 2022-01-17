@@ -33,7 +33,7 @@ Esse recurso vai permitir que o cliente veja as informações dos pedidos feitos
 ###  Dados das pizzarias
 O sistema vai manter informações de cadastro dos clientes e dos funcionários como cpf, conta de usuário, nome, idade e salário de forma segura. 
 ### Cardápio 
-O cliente poderá ver as opções de produtos  disponíveis e indisponíveis de cada pizzaria do galego 
+O cliente poderá ver as opções de produtos  disponíveis de cada pizzaria do galego 
 podendo escolher mais de um produto para compra.
 ###  Reembolso
 Se o cliente tiver motivos para reclamar da pizzaria poderá pedir reembolso através desse recurso.
