@@ -7,3 +7,4 @@ Este artefato documenta a arquitetura a ser implementada no software e abrange a
 https://github.com/mariajhullya/Pizzaria-Galego/issues/1#issue-1106460882
 # Visão Lógica
 ## Classes
+https://github.com/mariajhullya/Pizzaria-Galego/issues/2#issue-1108364377
