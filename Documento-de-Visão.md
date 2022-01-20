@@ -23,27 +23,24 @@ Com o momento de Pandemia e dado o isolamento houve uma crescente demanda por se
 O sistema irá oferecer uma maneira informatizada e eficiente de controlar os pedidos e o fluxo caixa das pizzarias do galego
 
 # Recursos do produto 
-###  Visualizar informações de cada pizzaria
+###  informar sobre cada pizzaria 
 Esse recurso vai permitir ao proprietário  ver informações como gastos, lucro além 
 de produtos adquiridos e vendidos de cada pizzaria.
-###  Avaliar pedidos
+###  Avaliar pedido
 Permite ao cliente  avaliar o atendimento da pizzaria podendo dar no máximo 5 estrelas e no mínimo 1 estrela ao atendimento dos funcionários dando o feedback necessário aos funcionários 
-### Visualizar informações  do produto 
+### Informar sobre o pedido 
 Esse recurso vai permitir que o cliente veja as informações dos pedidos feitos, como o tempo estimado de entrega e nome do entregador. 
-###  Dados das pizzarias
-O sistema vai manter informações de cadastro dos clientes e dos funcionários como cpf, conta de usuário, nome, idade e salário de forma segura. 
-### Cardápio 
+
+### Ver cardápio 
 O cliente poderá ver as opções de produtos  disponíveis de cada pizzaria do galego 
 podendo escolher mais de um produto para compra.
-###  Reembolso
+###  Reembolsar valor pago
 Se o cliente tiver motivos para reclamar da pizzaria poderá pedir reembolso através desse recurso.
-### Dados do gerente
 
-Com esse sistema o gerente poderá disponibilizar cupons de desconto  aos clientes, poderá modificar o preço dos produtos e terá os dados dos funcionários como salário, nome do empregado e tempo de emprego.
-###  Notificações 
-Com esse recurso  o cliente será notificado quando tiver promoção e descontos de produtos além de ser notificado quando  sua compra sair para entrega e quando seu pedido chegar.
-###  Cancelamento de pedido
-Com esse recurso o cliente caso desista da compra do pedido poderá cancelar o pedido antes da compra ser realiza, não será possível cancelar o pedido após a compra ser realizada.
+###  Notificar promoções 
+Com esse recurso  o cliente será notificado quando tiver promoção e descontos de produtos além de ser notificado quando  sua compra sair para entrega .
+###  Cancelar pedido
+Com esse recurso o cliente caso desista da compra do produto  poderá cancelar o pedido antes da compra ser realiza, não será possível cancelar o pedido após a compra ser realizada.
 
 
 
