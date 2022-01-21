@@ -23,7 +23,7 @@ Com o momento de Pandemia e dado o isolamento houve uma crescente demanda por se
 O sistema irá oferecer uma maneira informatizada e eficiente de controlar os pedidos e o fluxo caixa das pizzarias do galego
 
 # Recursos do produto 
-###  informar sobre cada pizzaria 
+###  Informar sobre cada pizzaria 
 Esse recurso vai permitir ao proprietário  ver informações como gastos, lucro além 
 de produtos adquiridos e vendidos de cada pizzaria.
 ###  Avaliar pedido
